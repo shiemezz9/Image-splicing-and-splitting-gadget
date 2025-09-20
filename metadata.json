@@ -1,0 +1,5 @@
+{
+  "name": "Image Stitcher & Splitter",
+  "description": "An online tool to stitch multiple images into a single file. The application embeds metadata, allowing you to upload a stitched image later to disassemble it back into its original parts without quality loss.",
+  "requestFramePermissions": []
+}
